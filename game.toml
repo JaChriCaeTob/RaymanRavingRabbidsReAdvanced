@@ -1,0 +1,43 @@
+# Rayman: Raving Rabbids (Europe) (En,Fr,De,Es,It,Nl)
+# Game Boy Advance static-recompilation project configuration.
+
+[game]
+name = "Rayman: Raving Rabbids"
+short_name = "rayman_raving_rabbids"
+
+[program]
+name = "Rayman: Raving Rabbids (Europe, En/Fr/De/Es/It/Nl)"
+id = "BQ3P"
+load_address = 0x08000000
+size = 0x01000000
+entry_pc = 0x08000000
+speculative_literal_harvest = true
+static_resume_all = true
+codegen_shards = 32
+
+[identity]
+sha1 = "78e51cb33f52ebd17383faf0f153d91e677dcac9"
+md5 = "9630eae3565e47174448d3380850c7a9"
+
+[rom]
+path = "../Rayman - Raving Rabbids (Europe) (En,Fr,De,Es,It,Nl).gba"
+sha1 = "78e51cb33f52ebd17383faf0f153d91e677dcac9"
+
+[save]
+# ROM carries the Nintendo EEPROM_V124 signature. The runtime starts from the
+# default 8 KiB (64 Kbit) part and narrows to 512 bytes if the game's own
+# EEPROM requests use 6-bit addresses.
+type = "eeprom"
+path = "saves/rayman_raving_rabbids_eu.sav"
+
+[runtime]
+debug_port = 19880
+window_title = "RaymanRavingRabbidsRecomp"
+
+[video]
+screen = "frontlit"
+view_width = 240
+resize_view = false
+
+[audio]
+shadow = false

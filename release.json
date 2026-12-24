@@ -1,0 +1,12 @@
+{
+  "name": "Rayman: Raving Rabbids",
+  "target": "RaymanRavingRabbidsRecomp",
+  "version": "0.0.1",
+  "default_variant": "eu",
+  "variants": {
+    "eu": {
+      "config": "game.toml",
+      "rom_sha1": "78e51cb33f52ebd17383faf0f153d91e677dcac9"
+    }
+  }
+}
